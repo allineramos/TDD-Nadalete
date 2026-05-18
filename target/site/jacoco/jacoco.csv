@@ -1,0 +1,7 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+tdd-exercises,ex3,Cargo,0,27,0,0,0,5,0,1,0,1
+tdd-exercises,ex3,Funcionario,6,21,0,0,2,8,2,3,2,3
+tdd-exercises,ex3,CalculadoraSalario,8,45,1,9,2,5,2,6,1,1
+tdd-exercises,ex2,Person,12,126,1,21,4,28,5,13,4,3
+tdd-exercises,ex2,Email,4,9,0,0,2,4,1,2,1,2
+tdd-exercises,ex1,Triangulo,3,46,2,20,1,9,3,10,1,1
