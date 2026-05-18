@@ -28,6 +28,8 @@ mvn clean test jacoco:report
 2. Após a execução com sucesso (BUILD SUCCESS), vá até o diretório `target/site/jacoco` gerado.
 3. Abra o arquivo **`index.html`** no seu navegador de preferência.
 
+![Relatório de Cobertura JaCoCo](./coverage-report.png)
+
 > **Resultados Atuais**: A suíte cobre 100% das regras de negócio implementadas para os três exercícios:
 > - **Ex 1 (Triângulo)**: Validação de todas as permutações e cenários de erros (isósceles, escaleno, equilátero, soma de lados menores/iguais, zeros e negativos).
 > - **Ex 2 (Validador de Person)**: Validação de estrutura do nome, intervalo de idade, e-mail associado obrigatório e verificação de regex de formato do e-mail.
